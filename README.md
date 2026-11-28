@@ -11,7 +11,9 @@ currently refuse. Round 2 target CLI tests exercised the authored and mock comma
 See [the proposed CLI journey](docs/user/CLI.md), [limitations](LIMITATIONS.md), and
 [deferred CLI/report checks](tests/README.md). No keys or hosted services are needed for
 the authored demo. The app-local target environment uses requirements-test-resolved.txt.
-Installed-artifact replay, actual validator/model runs and independent acceptance remain pending.
+On 2026-11-28 `pytest` passed 489 tests with those pins, including a mock ledger
+read-back from a later CLI process. Installed-artifact replay, actual validator/model runs
+and independent acceptance remain pending.
 
 Integrated source journey: `demo --mock` calls the original developer generator, parser
 and B0. Authored-response mock-map/mock-propose commands use the persistent money ledger;
